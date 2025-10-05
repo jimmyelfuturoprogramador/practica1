@@ -1,0 +1,12 @@
+{
+    "name": "practicas1",
+    "description": "Practicas  de IOT para uso de char",
+    "version": "0.0.1",
+    "dependencies": {},
+    "node-red": {
+        "settings": {
+            "flowFile": "flows.json",
+            "credentialsFile": "flows_cred.json"
+        }
+    }
+}

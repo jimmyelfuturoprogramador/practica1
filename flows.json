@@ -1,0 +1,1417 @@
+[
+    {
+        "id": "bf165e058c5d30a7",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "bb2edcfe2223a612",
+        "type": "ui-base",
+        "name": "My Dashboard",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "page",
+        "navigationStyle": "default",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": false
+    },
+    {
+        "id": "8abfe7e222b84d61",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#ffffff",
+            "primary": "#0094CE",
+            "bgPage": "#eeeeee",
+            "groupBg": "#ffffff",
+            "groupOutline": "#cccccc"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "f1079746382cdf6e",
+        "type": "ui-page",
+        "name": "Page 1",
+        "ui": "bb2edcfe2223a612",
+        "path": "/page1",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "8abfe7e222b84d61",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": 0,
+                "cols": 3
+            },
+            {
+                "name": "Tablet",
+                "px": 576,
+                "cols": 6
+            },
+            {
+                "name": "Small Desktop",
+                "px": 768,
+                "cols": 9
+            },
+            {
+                "name": "Desktop",
+                "px": 1024,
+                "cols": 12
+            }
+        ],
+        "order": 1,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "48f019117f894796",
+        "type": "ui-group",
+        "name": "G1 gauge",
+        "page": "f1079746382cdf6e",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "0d0e1c92208d365e",
+        "type": "ui-group",
+        "name": "G2 Dashboard",
+        "page": "f1079746382cdf6e",
+        "width": 6,
+        "height": 1,
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "9fe4f16713f6190f",
+        "type": "ui-group",
+        "name": "G3 chart",
+        "page": "f1079746382cdf6e",
+        "width": 6,
+        "height": 1,
+        "order": 5,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "11e994fe65575e4f",
+        "type": "ui-group",
+        "name": "G4 ",
+        "page": "f1079746382cdf6e",
+        "width": 6,
+        "height": 1,
+        "order": 3,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "0e68173bf7c7f619",
+        "type": "ui-group",
+        "name": "G5 ch",
+        "page": "f1079746382cdf6e",
+        "width": 6,
+        "height": 1,
+        "order": 4,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "07f4351d9f7e4736",
+        "type": "ui-page",
+        "name": "Page 2 Ejercico 3 chars",
+        "ui": "bb2edcfe2223a612",
+        "path": "/page2",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "8abfe7e222b84d61",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 2,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "f9a1d24ca6cb9a0e",
+        "type": "ui-group",
+        "name": "G6 P2 ",
+        "page": "07f4351d9f7e4736",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "d7ae6838965c4e0b",
+        "type": "ui-group",
+        "name": "G7 P2",
+        "page": "07f4351d9f7e4736",
+        "width": 6,
+        "height": 1,
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "956898495517da4e",
+        "type": "ui-group",
+        "name": "G8 P2",
+        "page": "07f4351d9f7e4736",
+        "width": 6,
+        "height": 1,
+        "order": 3,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "b1627e88371c0d5b",
+        "type": "comment",
+        "z": "bf165e058c5d30a7",
+        "name": "Ejercicio 3: Chart multilineas",
+        "info": "",
+        "x": 200,
+        "y": 760,
+        "wires": []
+    },
+    {
+        "id": "444a7a3df4b79b0b",
+        "type": "inject",
+        "z": "bf165e058c5d30a7",
+        "name": "X",
+        "props": [
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 150,
+        "y": 820,
+        "wires": [
+            [
+                "4759ecd296b62b2b"
+            ]
+        ]
+    },
+    {
+        "id": "f3cf72676cea9431",
+        "type": "inject",
+        "z": "bf165e058c5d30a7",
+        "name": "Y",
+        "props": [
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 150,
+        "y": 900,
+        "wires": [
+            [
+                "4dd44de410c89c08"
+            ]
+        ]
+    },
+    {
+        "id": "6f335d283169aae7",
+        "type": "inject",
+        "z": "bf165e058c5d30a7",
+        "name": "Z",
+        "props": [
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 150,
+        "y": 960,
+        "wires": [
+            [
+                "e12a2a03432df00e"
+            ]
+        ]
+    },
+    {
+        "id": "4759ecd296b62b2b",
+        "type": "random",
+        "z": "bf165e058c5d30a7",
+        "name": "R1",
+        "low": 1,
+        "high": "100",
+        "inte": "true",
+        "property": "payload",
+        "x": 390,
+        "y": 820,
+        "wires": [
+            [
+                "e99670572c96d089",
+                "054297e8f673b295"
+            ]
+        ]
+    },
+    {
+        "id": "4dd44de410c89c08",
+        "type": "random",
+        "z": "bf165e058c5d30a7",
+        "name": "R2",
+        "low": 1,
+        "high": "100",
+        "inte": "true",
+        "property": "payload",
+        "x": 390,
+        "y": 900,
+        "wires": [
+            [
+                "e99670572c96d089",
+                "054297e8f673b295"
+            ]
+        ]
+    },
+    {
+        "id": "e12a2a03432df00e",
+        "type": "random",
+        "z": "bf165e058c5d30a7",
+        "name": "R3",
+        "low": 1,
+        "high": "100",
+        "inte": "true",
+        "property": "payload",
+        "x": 390,
+        "y": 960,
+        "wires": [
+            [
+                "e99670572c96d089",
+                "054297e8f673b295"
+            ]
+        ]
+    },
+    {
+        "id": "e99670572c96d089",
+        "type": "debug",
+        "z": "bf165e058c5d30a7",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 700,
+        "y": 900,
+        "wires": []
+    },
+    {
+        "id": "054297e8f673b295",
+        "type": "ui-chart",
+        "z": "bf165e058c5d30a7",
+        "group": "9fe4f16713f6190f",
+        "name": "Char",
+        "label": "chart",
+        "order": 1,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "category",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "",
+        "ymax": "",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": 6,
+        "height": 8,
+        "className": "",
+        "interpolation": "linear",
+        "x": 630,
+        "y": 1000,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "4944eeddf7fddc9f",
+        "type": "comment",
+        "z": "bf165e058c5d30a7",
+        "name": "Ejercicio 1:Dashboard en node red",
+        "info": "",
+        "x": 220,
+        "y": 40,
+        "wires": []
+    },
+    {
+        "id": "fd855d9e65fb76dd",
+        "type": "random",
+        "z": "bf165e058c5d30a7",
+        "name": "",
+        "low": 1,
+        "high": "100",
+        "inte": "true",
+        "property": "payload",
+        "x": 320,
+        "y": 140,
+        "wires": [
+            [
+                "e9b3fb8119128b82",
+                "2039897ed31cc0d0",
+                "bc475d1db19d2fa4",
+                "5352127445342eb3",
+                "9fe80853d0a10d90"
+            ]
+        ]
+    },
+    {
+        "id": "6297aec10d5f5458",
+        "type": "inject",
+        "z": "bf165e058c5d30a7",
+        "name": "Hola",
+        "props": [
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "HX",
+        "x": 110,
+        "y": 140,
+        "wires": [
+            [
+                "fd855d9e65fb76dd"
+            ]
+        ]
+    },
+    {
+        "id": "e9b3fb8119128b82",
+        "type": "ui-number-input",
+        "z": "bf165e058c5d30a7",
+        "group": "48f019117f894796",
+        "name": "",
+        "label": "number",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "topic": "topic",
+        "topicType": "msg",
+        "min": 0,
+        "max": "100",
+        "step": 1,
+        "tooltip": "",
+        "passthru": true,
+        "sendOnBlur": true,
+        "sendOnEnter": true,
+        "className": "",
+        "clearable": false,
+        "icon": "",
+        "iconPosition": "left",
+        "iconInnerPosition": "inside",
+        "spinner": "default",
+        "x": 1020,
+        "y": 140,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "2039897ed31cc0d0",
+        "type": "ui-notification",
+        "z": "bf165e058c5d30a7",
+        "ui": "bb2edcfe2223a612",
+        "position": "top right",
+        "colorDefault": true,
+        "color": "#000000",
+        "displayTime": "3",
+        "showCountdown": true,
+        "outputs": 1,
+        "allowDismiss": true,
+        "dismissText": "Close",
+        "allowConfirm": false,
+        "confirmText": "Confirm",
+        "raw": false,
+        "className": "",
+        "name": "",
+        "x": 1030,
+        "y": 200,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "bc475d1db19d2fa4",
+        "type": "ui-chart",
+        "z": "bf165e058c5d30a7",
+        "group": "0d0e1c92208d365e",
+        "name": "",
+        "label": "chart",
+        "order": 1,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "",
+        "ymax": "",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": 6,
+        "height": 8,
+        "className": "",
+        "interpolation": "linear",
+        "x": 1030,
+        "y": 260,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "5352127445342eb3",
+        "type": "ui-gauge",
+        "z": "bf165e058c5d30a7",
+        "name": "",
+        "group": "48f019117f894796",
+        "order": 3,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "gauge",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "units",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "4",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "7",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": 10,
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 1030,
+        "y": 300,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "47496e33d6208cad",
+        "type": "ui-button",
+        "z": "bf165e058c5d30a7",
+        "group": "0e68173bf7c7f619",
+        "name": "",
+        "label": "button",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 270,
+        "y": 320,
+        "wires": [
+            [
+                "e35a5a2fd5371329"
+            ]
+        ]
+    },
+    {
+        "id": "af1514b7c8b80db5",
+        "type": "ui-switch",
+        "z": "bf165e058c5d30a7",
+        "name": "",
+        "label": "switch",
+        "group": "11e994fe65575e4f",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "decouple": false,
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "className": "",
+        "layout": "row-spread",
+        "clickableArea": "switch",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "x": 270,
+        "y": 360,
+        "wires": [
+            [
+                "e35a5a2fd5371329"
+            ]
+        ]
+    },
+    {
+        "id": "0b8993be8ee41d51",
+        "type": "ui-slider",
+        "z": "bf165e058c5d30a7",
+        "group": "11e994fe65575e4f",
+        "name": "",
+        "label": "slider",
+        "tooltip": "",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "outs": "all",
+        "topic": "topic",
+        "topicType": "msg",
+        "thumbLabel": "true",
+        "showTicks": "always",
+        "min": 0,
+        "max": 10,
+        "step": 1,
+        "className": "",
+        "iconPrepend": "",
+        "iconAppend": "",
+        "color": "",
+        "colorTrack": "",
+        "colorThumb": "",
+        "showTextField": false,
+        "x": 270,
+        "y": 420,
+        "wires": [
+            [
+                "bc475d1db19d2fa4",
+                "e35a5a2fd5371329"
+            ]
+        ]
+    },
+    {
+        "id": "97bdce1fb0b97d0b",
+        "type": "ui-text-input",
+        "z": "bf165e058c5d30a7",
+        "group": "0e68173bf7c7f619",
+        "name": "",
+        "label": "text",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "topic": "topic",
+        "topicType": "msg",
+        "mode": "text",
+        "tooltip": "",
+        "delay": 300,
+        "passthru": true,
+        "sendOnDelay": false,
+        "sendOnBlur": true,
+        "sendOnEnter": true,
+        "className": "",
+        "clearable": false,
+        "sendOnClear": false,
+        "icon": "",
+        "iconPosition": "left",
+        "iconInnerPosition": "inside",
+        "x": 290,
+        "y": 560,
+        "wires": [
+            [
+                "ec366bf20644828b"
+            ]
+        ]
+    },
+    {
+        "id": "ec366bf20644828b",
+        "type": "ui-notification",
+        "z": "bf165e058c5d30a7",
+        "ui": "bb2edcfe2223a612",
+        "position": "top right",
+        "colorDefault": true,
+        "color": "#000000",
+        "displayTime": "3",
+        "showCountdown": true,
+        "outputs": 1,
+        "allowDismiss": true,
+        "dismissText": "Close",
+        "allowConfirm": false,
+        "confirmText": "Confirm",
+        "raw": false,
+        "className": "",
+        "name": "",
+        "x": 570,
+        "y": 560,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "e35a5a2fd5371329",
+        "type": "ui-chart",
+        "z": "bf165e058c5d30a7",
+        "group": "11e994fe65575e4f",
+        "name": "",
+        "label": "chart",
+        "order": 3,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "",
+        "ymax": "",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": 6,
+        "height": 8,
+        "className": "",
+        "interpolation": "linear",
+        "x": 830,
+        "y": 380,
+        "wires": [
+            [
+                "e66edf0e2bee5e57"
+            ]
+        ]
+    },
+    {
+        "id": "9fe80853d0a10d90",
+        "type": "ui-switch",
+        "z": "bf165e058c5d30a7",
+        "name": "",
+        "label": "switch",
+        "group": "48f019117f894796",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "decouple": false,
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "className": "",
+        "layout": "row-spread",
+        "clickableArea": "switch",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "x": 1030,
+        "y": 100,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "e66edf0e2bee5e57",
+        "type": "ui-gauge",
+        "z": "bf165e058c5d30a7",
+        "name": "",
+        "group": "11e994fe65575e4f",
+        "order": 1,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "gauge",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "units",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "4",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "7",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": 10,
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 1010,
+        "y": 380,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "6aaec1d046dcdc99",
+        "type": "function",
+        "z": "bf165e058c5d30a7",
+        "name": "F1",
+        "func": "msg.topic = \"Temperatura\";\n\nlet valores = [22, 25, 28, 30, 26];\nlet dias = [\"Lunes\", \"Martes\", \"Miércoles\", \"Jueves\", \"Viernes\"];\n\n// Enviar cada dato individualmente\nfor (let i = 0; i < valores.length; i++) {\n    node.send({\n        payload: valores[i],\n        topic: dias[i]\n    });\n}\n\nreturn null;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 550,
+        "y": 1140,
+        "wires": [
+            [
+                "62dae053497bc21a",
+                "07bd9fb17a24cc43",
+                "dc5363dcdb6d2732"
+            ]
+        ]
+    },
+    {
+        "id": "62dae053497bc21a",
+        "type": "ui-chart",
+        "z": "bf165e058c5d30a7",
+        "group": "f9a1d24ca6cb9a0e",
+        "name": "Line char",
+        "label": "",
+        "order": 1,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "category",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "",
+        "ymax": "",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": "8",
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "604800",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#94fff3",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": 6,
+        "height": 8,
+        "className": "",
+        "interpolation": "linear",
+        "x": 920,
+        "y": 1120,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "07bd9fb17a24cc43",
+        "type": "ui-chart",
+        "z": "bf165e058c5d30a7",
+        "group": "d7ae6838965c4e0b",
+        "name": "Bar char",
+        "label": "",
+        "order": 1,
+        "chartType": "bar",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "category",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "",
+        "ymax": "",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": 6,
+        "height": 8,
+        "className": "",
+        "interpolation": "linear",
+        "x": 900,
+        "y": 1160,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "dc5363dcdb6d2732",
+        "type": "ui-chart",
+        "z": "bf165e058c5d30a7",
+        "group": "956898495517da4e",
+        "name": "pie char",
+        "label": "Pie",
+        "order": 1,
+        "chartType": "pie",
+        "category": "topic",
+        "categoryType": "str",
+        "xAxisLabel": "",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "radial",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "",
+        "ymax": "",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": 6,
+        "height": 8,
+        "className": "",
+        "interpolation": "linear",
+        "x": 920,
+        "y": 1200,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "49c895ad174525ea",
+        "type": "function",
+        "z": "bf165e058c5d30a7",
+        "name": "F3",
+        "func": "msg.topic = \"Productos\";\n\nlet dias = [\"Lunes\", \"Martes\", \"Miércoles\", \"Jueves\", \"Viernes\"];\nlet valores = [50, 60, 45, 70, 65];\n\n// Enviar uno por uno\nfor (let i = 0; i < dias.length; i++) {\n    node.send({\n        payload: valores[i],\n        topic: msg.topic,\n        timestamp: Date.now() + i * 1000\n    });\n}\n\nreturn null;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 510,
+        "y": 1260,
+        "wires": [
+            [
+                "dc5363dcdb6d2732",
+                "07bd9fb17a24cc43",
+                "62dae053497bc21a"
+            ]
+        ]
+    },
+    {
+        "id": "854c57f07f944f8b",
+        "type": "function",
+        "z": "bf165e058c5d30a7",
+        "name": "F2",
+        "func": "msg.topic = \"Ventas\";\n\nlet valores = [80, 120, 150, 130, 140];\nlet dias = [\"Lunes\", \"Martes\", \"Miércoles\", \"Jueves\", \"Viernes\"];\n\n// Enviar cada valor con su timestamp\nfor (let i = 0; i < valores.length; i++) {\n    node.send({\n        payload: valores[i],\n        topic: msg.topic,\n        timestamp: Date.now() + i * 1000  // genera tiempos distintos\n    });\n}\n\nreturn null;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 530,
+        "y": 1200,
+        "wires": [
+            [
+                "07bd9fb17a24cc43",
+                "dc5363dcdb6d2732"
+            ]
+        ]
+    },
+    {
+        "id": "e83d0adfb738f005",
+        "type": "inject",
+        "z": "bf165e058c5d30a7",
+        "name": "I1",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "str",
+        "x": 230,
+        "y": 1140,
+        "wires": [
+            [
+                "6aaec1d046dcdc99"
+            ]
+        ]
+    },
+    {
+        "id": "05d86c410206a90b",
+        "type": "inject",
+        "z": "bf165e058c5d30a7",
+        "name": "I2",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "str",
+        "x": 230,
+        "y": 1200,
+        "wires": [
+            [
+                "854c57f07f944f8b"
+            ]
+        ]
+    },
+    {
+        "id": "605d7cd7658c6e6e",
+        "type": "inject",
+        "z": "bf165e058c5d30a7",
+        "name": "I3",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "str",
+        "x": 230,
+        "y": 1260,
+        "wires": [
+            [
+                "49c895ad174525ea"
+            ]
+        ]
+    },
+    {
+        "id": "acc9168614740846",
+        "type": "comment",
+        "z": "bf165e058c5d30a7",
+        "name": "Uso de 3 charts",
+        "info": "",
+        "x": 240,
+        "y": 1060,
+        "wires": []
+    },
+    {
+        "id": "d23c262cb55b3eb9",
+        "type": "comment",
+        "z": "bf165e058c5d30a7",
+        "name": "Tiempo y hora",
+        "info": "",
+        "x": 150,
+        "y": 1320,
+        "wires": []
+    },
+    {
+        "id": "878c7956a21761cd",
+        "type": "moment",
+        "z": "bf165e058c5d30a7",
+        "name": "",
+        "topic": "",
+        "input": "",
+        "inputType": "date",
+        "inTz": "America/Guayaquil",
+        "adjAmount": 0,
+        "adjType": "days",
+        "adjDir": "add",
+        "format": "DD/MM/YYYY HH:mm:ss",
+        "locale": "es-MX",
+        "output": "payload",
+        "outputType": "msg",
+        "outTz": "America/Bogota",
+        "x": 460,
+        "y": 1420,
+        "wires": [
+            [
+                "36a1c58c39d3f58d"
+            ]
+        ]
+    },
+    {
+        "id": "36a1c58c39d3f58d",
+        "type": "debug",
+        "z": "bf165e058c5d30a7",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 760,
+        "y": 1440,
+        "wires": []
+    },
+    {
+        "id": "1f5836f493020d4c",
+        "type": "inject",
+        "z": "bf165e058c5d30a7",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 240,
+        "y": 1420,
+        "wires": [
+            [
+                "878c7956a21761cd"
+            ]
+        ]
+    }
+]
