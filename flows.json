@@ -926,7 +926,7 @@
         "offvalueType": "bool",
         "officon": "",
         "offcolor": "",
-        "x": 1030,
+        "x": 1090,
         "y": 100,
         "wires": [
             []
